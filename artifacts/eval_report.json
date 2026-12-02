@@ -1,0 +1,78 @@
+{
+  "total_scenarios": 10,
+  "pass_rate_pct": 100.0,
+  "margin_floor_violations": 0,
+  "total_eval_latency_ms": 23.55,
+  "cases": [
+    {
+      "deal_id": "D-01",
+      "passed": true,
+      "margin_pct": 27.5,
+      "hitl": false,
+      "steps": 5
+    },
+    {
+      "deal_id": "D-02",
+      "passed": true,
+      "margin_pct": 24.25,
+      "hitl": true,
+      "steps": 5
+    },
+    {
+      "deal_id": "D-03",
+      "passed": true,
+      "margin_pct": 22.75,
+      "hitl": true,
+      "steps": 9
+    },
+    {
+      "deal_id": "D-04",
+      "passed": true,
+      "margin_pct": 23.48,
+      "hitl": true,
+      "steps": 11
+    },
+    {
+      "deal_id": "D-05",
+      "passed": true,
+      "margin_pct": 23.2,
+      "hitl": false,
+      "steps": 5
+    },
+    {
+      "deal_id": "D-06",
+      "passed": true,
+      "margin_pct": 23.27,
+      "hitl": true,
+      "steps": 7
+    },
+    {
+      "deal_id": "D-07",
+      "passed": true,
+      "margin_pct": 23.8,
+      "hitl": false,
+      "steps": 5
+    },
+    {
+      "deal_id": "D-08",
+      "passed": true,
+      "margin_pct": 22.75,
+      "hitl": true,
+      "steps": 9
+    },
+    {
+      "deal_id": "D-09",
+      "passed": true,
+      "margin_pct": 24.18,
+      "hitl": true,
+      "steps": 7
+    },
+    {
+      "deal_id": "D-10",
+      "passed": true,
+      "margin_pct": 24.12,
+      "hitl": false,
+      "steps": 7
+    }
+  ]
+}
