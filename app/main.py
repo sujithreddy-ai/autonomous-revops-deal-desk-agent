@@ -23,7 +23,7 @@ def health():
 @app.post("/deals/evaluate")
 def evaluate_deal(req: DealRequest):
     config = {"configurable": {"thread_id": req.deal_id}}
-    result = agent_app.invoke(req.model_dump(), config=config)
+    result = agent_app.invoke({**req.model_dump(), "trace": [], "revision_count": 0}, config=config)
     return {
         "deal_id": result["deal_id"],
         "approved_discount_pct": result["approved_discount_pct"],
